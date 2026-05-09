@@ -1,0 +1,12 @@
+﻿.wwebjs_auth/
+.wwebjs_cache/
+node_modules/
+audios/
+imagenes/
+descargas/
+transcripciones/
+transcripciones_limpias/
+resumenes_llama/
+notas/
+*.json
+.env
